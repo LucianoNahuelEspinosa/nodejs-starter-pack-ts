@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch --env-file=.env src/index.ts",
-    "build": "tsup",
+    "build": "node scripts/build.js",
     "start": "node --env-file=.env dist/index.js"
   },
   "keywords": [],
@@ -15,8 +15,8 @@
   "devDependencies": {
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
-    "@types/node": "25.5.0",
-    "tsup": "8.5.1",
+    "@types/node": "25.5.2",
+    "esbuild": "0.28.0",
     "tsx": "4.21.0",
     "typescript": "6.0.2"
   },
