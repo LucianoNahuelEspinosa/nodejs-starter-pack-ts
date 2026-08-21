@@ -5,6 +5,7 @@ import { corsOptions } from './config';
 
 import logger from './middlewares/logger';
 import rateLimiter from "./middlewares/rateLimiter";
+import errorHandler from "./middlewares/errorHandler";
 import routes from './routes';
 
 const app = express();
@@ -24,6 +25,7 @@ app.use(apiLimiter);
 
 const server = createServer(app);
 app.use("/api", routes);
+app.use(errorHandler);
 
 server.listen(port, () => {
     console.info(`Server running on port ${port}`);

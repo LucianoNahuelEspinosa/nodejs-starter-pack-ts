@@ -1,4 +1,5 @@
 import { Request, Response, NextFunction } from "express";
+import consolePrintWithTimedate from "@/helpers/consolePrintWithTimedate";
 
 /**
  * Logger Middleware
@@ -11,9 +12,7 @@ const logger = (req: Request, res: Response, next: NextFunction) => {
         res.on("finish", () => {
             const duration = Date.now() - start;
             const statusColor = getStatusColor(res.statusCode);
-            console.log(
-                `${req.method} ${req.originalUrl} ${statusColor(res.statusCode)} - ${duration}ms`
-            );
+            consolePrintWithTimedate("log", `${req.method} ${req.originalUrl} ${statusColor(res.statusCode)} - ${duration}ms`, true, "en-US");
         });
     }
 
