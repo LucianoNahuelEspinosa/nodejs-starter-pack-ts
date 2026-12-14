@@ -13,13 +13,13 @@
   "author": "Luciano Nahuel Espinosa",
   "license": "MIT",
   "devDependencies": {
-    "@swc/cli": "0.8.1",
-    "@swc/core": "1.16.20",
+    "@swc/cli": "0.8.2",
+    "@swc/core": "1.16.30",
     "@types/cors": "2.8.19",
     "@types/express": "5.0.6",
-    "@types/node": "26.6.5",
-    "tsc-alias": "1.9.9",
-    "tsx": "4.23.15",
+    "@types/node": "26.6.12",
+    "tsc-alias": "1.9.12",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   },
   "dependencies": {
